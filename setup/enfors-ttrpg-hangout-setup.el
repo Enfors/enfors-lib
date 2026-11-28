@@ -104,7 +104,7 @@
   <icon>https://ttrpg-hangout.com/images/feed-icon.png</icon>
   <logo>https://ttrpg-hangout.com/images/feed-logo.png</logo>
   <id>https://ttrpg-hangout.com/</id>
-  <updated>%sT00:00:00Z</updated>
+  <updated>%s</updated>
   <author>
     <name>Christer Enfors</name>
   </author>\n\n" now)))
