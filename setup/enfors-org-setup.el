@@ -43,6 +43,7 @@
         org-duration-format (quote h:mm)
         org-return-follows-link t
         org-clock-into-drawer t
+        org-clock-report-include-clocking-task t ; Show current in time tables
         org-log-into-drawer t)
 
   ;; Effort setup
