@@ -51,6 +51,7 @@
       '("")
       enfors-ängsvägen-agenda-files
       '("~/devel/RoamNotes/20261006143255-angsvagen.org")
+
       enfors-pf-campaign-agenda-files
       '("~/devel/RoamNotes/20240808163532-springhaven_pathfinder_campaign.org")
       enfors-ttrpg-hangout-agenda-files
@@ -62,6 +63,7 @@
 ;; home
 (setq enfors-home-agenda-files          ; Home
       (append
+       '("~/devel/RoamNotes/20260131184817-calendar.org")
        enfors-org-dev-agenda-files
        enfors-pf-campaign-agenda-files
        enfors-podcast-agenda-files
