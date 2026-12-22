@@ -48,7 +48,7 @@
       enfors-org-dev-agenda-files
       '("~/devel/RoamNotes/20260428085706-org_mode_contributor_liaison.org")
       enfors-kamomillgatan-agenda-files
-      '("")
+      '("~/devel/RoamNotes/20261118145550-kamomillgatan.org")
       enfors-ängsvägen-agenda-files
       '("~/devel/RoamNotes/20261006143255-angsvagen.org")
       enfors-pf-campaign-agenda-files
@@ -94,10 +94,10 @@
       (agenda-files . ,enfors-ttrpg-hangout-agenda-files)))
     ("Karlstad" .
      ((key        . "k")
-      (agenda-files  . ,enfors-home-agenda-files)))
+      (agenda-files  . ,enfors-karlstad-agenda-files)))
     ("Ekshärad" .
      ((key        . "e")
-      (agenda-files  . ,enfors-home-agenda-files)))
+      (agenda-files  . ,enfors-ekshärad-agenda-files)))
     ("Podcast" .
      ((key        . "p")
       (agenda-files  . ,enfors-podcast-agenda-files)))))
